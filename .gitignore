@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (optional if too large)
+model/*.pkl
+
+# Data files (optional if too large)
+data/neo_v2.csv
+# Keep small sample data like neo_v2_new.csv
+
